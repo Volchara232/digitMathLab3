@@ -1,0 +1,16 @@
+C:\Users\1\source\repos\digitLab3\digitLab3\bin\Debug\digitLab3.exe.config
+C:\Users\1\source\repos\digitLab3\digitLab3\bin\Debug\digitLab3.exe
+C:\Users\1\source\repos\digitLab3\digitLab3\bin\Debug\digitLab3.pdb
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\MainWindow.baml
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\MainWindow.g.cs
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\App.g.cs
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3_MarkupCompile.cache
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.g.resources
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.Properties.Resources.resources
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.csproj.GenerateResource.cache
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.exe
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.pdb
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\Task2Window.baml
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\Task2Window.g.cs

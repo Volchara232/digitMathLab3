@@ -55,12 +55,17 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="CubicSplineInterpolator.cs" />
     <Compile Include="LagrangeInterpolator.cs" />
+    <Compile Include="ManualCubicSpline.cs" />
     <Compile Include="NewtonInterpolator.cs" />
     <Compile Include="PlotRenderer.cs" />
     <Compile Include="SLAEInterpolator.cs" />
     <Compile Include="Task2Window.xaml.cs">
       <DependentUpon>Task2Window.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Task3Window.xaml.cs">
+      <DependentUpon>Task3Window.xaml</DependentUpon>
     </Compile>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -76,6 +81,9 @@
       <SubType>Code</SubType>
     </Compile>
     <Page Include="Task2Window.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Task3Window.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>

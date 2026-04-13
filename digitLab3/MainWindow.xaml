@@ -25,6 +25,7 @@
             <Button x:Name="PlotButton" Content="Построить график" Width="120" Margin="5" Click="PlotButton_Click"/>
             <Button x:Name="CheckButton" Content="Проверить совпадение" Width="140" Margin="5" Click="CheckButton_Click"/>
             <Button Content="Задание 2"  Margin="5" Click="OpenTask2Window_Click" />
+            <Button Content="Лабораторная 4 (Сплайны)" Margin="5" Click="OpenTask3Window_Click"/>
         </StackPanel>
 
         <ScrollViewer Grid.Row="3" MaxHeight="90" VerticalScrollBarVisibility="Auto">

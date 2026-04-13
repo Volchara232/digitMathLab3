@@ -14,3 +14,5 @@ C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.exe
 C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\digitLab3.pdb
 C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\Task2Window.baml
 C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\Task2Window.g.cs
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\Task3Window.baml
+C:\Users\1\source\repos\digitLab3\digitLab3\obj\Debug\Task3Window.g.cs

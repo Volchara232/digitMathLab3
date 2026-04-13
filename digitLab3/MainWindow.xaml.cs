@@ -35,6 +35,11 @@ namespace InterpolationApp
             var task2 = new Task2Window();
             task2.Show();
         }
+        private void OpenTask3Window_Click(object sender, RoutedEventArgs e)
+        {
+            var task3 = new Task3Window();
+            task3.Show();
+        }
         private void Draw()
         {
             renderer.Clear();

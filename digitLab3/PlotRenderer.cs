@@ -92,12 +92,16 @@ namespace InterpolationApp
             canvas.Children.Add(new Line { X1 = origin.X, Y1 = yStart.Y, X2 = origin.X, Y2 = yEnd.Y, Stroke = Brushes.Black, StrokeThickness = 1.5 });
         }
 
-        public void DrawCurve(IPolynomialInterpolator interpolator, Brush color)
+        public void DrawCurve(IPolynomialInterpolator interpolator, Brush color,
+                      DoubleCollection dashArray = null)
         {
             double w = canvas.ActualWidth, h = canvas.ActualHeight;
             if (w <= 0 || h <= 0) return;
 
             var polyline = new Polyline { Stroke = color, StrokeThickness = 2 };
+            if (dashArray != null)
+                polyline.StrokeDashArray = dashArray;
+
             int steps = 500;
             double step = (xMax - xMin) / steps;
             for (int i = 0; i <= steps; i++)

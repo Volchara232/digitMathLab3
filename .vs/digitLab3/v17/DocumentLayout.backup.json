@@ -3,44 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\1\\source\\repos\\digitLab3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\ipolynomialinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\ipolynomialinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\task2window.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\task2window.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\task2window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\task2window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\plotrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\plotrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\plotrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\lagrangeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\lagrangeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\slaeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\slaeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\task2window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\task2window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\newtoninterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\newtoninterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\task2window.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\task2window.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\task3window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\task3window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\task3window.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\task3window.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\manualcubicspline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\manualcubicspline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -49,6 +41,30 @@
     {
       "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\cubicsplineinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\cubicsplineinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|c:\\users\\1\\source\\repos\\digitlab3\\digitlab3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\ipolynomialinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\ipolynomialinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\lagrangeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\lagrangeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|C:\\Users\\1\\source\\repos\\digitLab3\\digitlab3\\newtoninterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3DE032-2478-48CE-B8B0-2B3E6167653B}|digitLab3\\digitLab3.csproj|solutionrelative:digitlab3\\newtoninterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,24 +74,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "App.config",
-              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\App.config",
-              "RelativeDocumentMoniker": "digitLab3\\App.config",
-              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\App.config",
-              "RelativeToolTip": "digitLab3\\App.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-04-13T18:47:59.556Z",
+              "DocumentIndex": 6,
+              "Title": "Task3Window.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task3Window.xaml.cs",
+              "RelativeDocumentMoniker": "digitLab3\\Task3Window.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task3Window.xaml.cs",
+              "RelativeToolTip": "digitLab3\\Task3Window.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwKgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T20:54:46.915Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
+              "Title": "Task3Window.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task3Window.xaml",
+              "RelativeDocumentMoniker": "digitLab3\\Task3Window.xaml",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task3Window.xaml",
+              "RelativeToolTip": "digitLab3\\Task3Window.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-13T20:54:25.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\App.xaml",
               "RelativeDocumentMoniker": "digitLab3\\App.xaml",
@@ -87,33 +115,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "PlotRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\PlotRenderer.cs",
+              "RelativeDocumentMoniker": "digitLab3\\PlotRenderer.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\PlotRenderer.cs",
+              "RelativeToolTip": "digitLab3\\PlotRenderer.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T07:27:13.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "digitLab3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "digitLab3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:37:05.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Point.cs",
+              "RelativeDocumentMoniker": "digitLab3\\Point.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Point.cs",
+              "RelativeToolTip": "digitLab3\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:03:26.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Task2Window.xaml.cs",
               "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task2Window.xaml.cs",
               "RelativeDocumentMoniker": "digitLab3\\Task2Window.xaml.cs",
               "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task2Window.xaml.cs",
               "RelativeToolTip": "digitLab3\\Task2Window.xaml.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAAC0AAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAcwC0AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-13T16:34:15.774Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IPolynomialInterpolator.cs",
-              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\IPolynomialInterpolator.cs",
-              "RelativeDocumentMoniker": "digitLab3\\IPolynomialInterpolator.cs",
-              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\IPolynomialInterpolator.cs",
-              "RelativeToolTip": "digitLab3\\IPolynomialInterpolator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T16:59:58.406Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Task2Window.xaml",
               "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Task2Window.xaml",
               "RelativeDocumentMoniker": "digitLab3\\Task2Window.xaml",
@@ -125,20 +179,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PlotRenderer.cs",
-              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\PlotRenderer.cs",
-              "RelativeDocumentMoniker": "digitLab3\\PlotRenderer.cs",
-              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\PlotRenderer.cs",
-              "RelativeToolTip": "digitLab3\\PlotRenderer.cs",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAswGQAAAAaAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "SLAEInterpolator.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\SLAEInterpolator.cs",
+              "RelativeDocumentMoniker": "digitLab3\\SLAEInterpolator.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\SLAEInterpolator.cs",
+              "RelativeToolTip": "digitLab3\\SLAEInterpolator.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwEcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T07:27:13.197Z",
+              "WhenOpened": "2026-04-13T07:27:56.155Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\MainWindow.xaml",
               "RelativeDocumentMoniker": "digitLab3\\MainWindow.xaml",
@@ -150,33 +204,58 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\App.config",
+              "RelativeDocumentMoniker": "digitLab3\\App.config",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\App.config",
+              "RelativeToolTip": "digitLab3\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-13T18:47:59.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "SLAEInterpolator.cs",
-              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\SLAEInterpolator.cs",
-              "RelativeDocumentMoniker": "digitLab3\\SLAEInterpolator.cs",
-              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\SLAEInterpolator.cs",
-              "RelativeToolTip": "digitLab3\\SLAEInterpolator.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAA7wEcAAAABAAAAAAAAAA==",
+              "Title": "ManualCubicSpline.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\ManualCubicSpline.cs",
+              "RelativeDocumentMoniker": "digitLab3\\ManualCubicSpline.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\ManualCubicSpline.cs",
+              "RelativeToolTip": "digitLab3\\ManualCubicSpline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T07:27:56.155Z",
+              "WhenOpened": "2026-04-13T23:14:32.221Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "digitLab3\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\MainWindow.xaml.cs",
-              "RelativeToolTip": "digitLab3\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAA9wE8AAAABAAAAAAAAAA==",
+              "Title": "CubicSplineInterpolator.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\CubicSplineInterpolator.cs",
+              "RelativeDocumentMoniker": "digitLab3\\CubicSplineInterpolator.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\CubicSplineInterpolator.cs",
+              "RelativeToolTip": "digitLab3\\CubicSplineInterpolator.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwF4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T06:37:05.892Z",
+              "WhenOpened": "2026-04-13T20:54:01.712Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
+              "Title": "IPolynomialInterpolator.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\IPolynomialInterpolator.cs",
+              "RelativeDocumentMoniker": "digitLab3\\IPolynomialInterpolator.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\IPolynomialInterpolator.cs",
+              "RelativeToolTip": "digitLab3\\IPolynomialInterpolator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:59:58.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "NewtonInterpolator.cs",
               "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\NewtonInterpolator.cs",
               "RelativeDocumentMoniker": "digitLab3\\NewtonInterpolator.cs",
@@ -184,12 +263,11 @@
               "RelativeToolTip": "digitLab3\\NewtonInterpolator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T17:00:17.232Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-13T17:00:17.232Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 14,
               "Title": "LagrangeInterpolator.cs",
               "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\LagrangeInterpolator.cs",
               "RelativeDocumentMoniker": "digitLab3\\LagrangeInterpolator.cs",
@@ -197,21 +275,7 @@
               "RelativeToolTip": "digitLab3\\LagrangeInterpolator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T17:00:00.458Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Point.cs",
-              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Point.cs",
-              "RelativeDocumentMoniker": "digitLab3\\Point.cs",
-              "ToolTip": "C:\\Users\\1\\source\\repos\\digitLab3\\digitLab3\\Point.cs",
-              "RelativeToolTip": "digitLab3\\Point.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T17:03:26.616Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-13T17:00:00.458Z"
             }
           ]
         }
